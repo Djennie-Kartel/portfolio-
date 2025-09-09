@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio — CHIADJEU Djennie Kartel</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <div class="container">
+    <div class="brand">CHIADJEU Djennie Kartel</div>
+    <nav>
+      <a href="#accueil">Accueil</a>
+      <a href="#about">À propos</a>
+      <a href="#projects">Projets</a>
+      <a href="#skills">Compétences</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section id="accueil" class="hero">
+  <div class="hero-text">
+    <h1>Je suis CHIADJEU Djennie Kartel, passionnée par le développement web et l’innovation digitale !</h1>
+    <p>Assistante de projet • Développement web • Innovation digitale • Francophonie</p>
+    <a href="#projects" class="btn">Voir mes projets</a>
+  </div>
+  <div class="hero-img">
+    <img src="assets/profile.jpg" alt="Photo de CHIADJEU Djennie Kartel">
+  </div>
+</section>
+
+<section id="about">
+  <h2>À propos</h2>
+  <div class="about">
+    <img src="assets/profile.jpg" alt="Portrait de CHIADJEU Djennie Kartel">
+    <div class="about-text">
+      <p>Je suis CHIADJEU Djennie Kartel, diplômée de l’IRIC en Francophonie et Relations Internationales, avec une Licence en Économie et Finances Internationales.</p>
+      <p>J’ai acquis une expérience riche à travers divers stages en ministères, ONG et entreprises, ainsi que dans la coordination d’initiatives francophones et entrepreneuriales.</p>
+      <a href="#" class="btn">Télécharger mon CV</a>
+    </div>
+  </div>
+</section>
+
+<section id="projects" class="projects">
+  <h2>Mes Projets</h2>
+  <div class="cards" id="projectsContainer"></div>
+</section>
+
+<section id="skills" class="skills">
+  <h2>Mes Compétences</h2>
+  <div class="grid">
+    <div class="skill-block">
+      <h3>Soft Skills</h3>
+      <div class="skill"><span>Gestion de projet</span><div class="progress"><div style="width:90%"></div></div></div>
+      <div class="skill"><span>Communication</span><div class="progress"><div style="width:85%"></div></div></div>
+      <div class="skill"><span>Adaptabilité</span><div class="progress"><div style="width:80%"></div></div></div>
+    </div>
+    <div class="skill-block">
+      <h3>Hard Skills</h3>
+      <div class="skill"><span>HTML/CSS</span><div class="progress"><div style="width:70%"></div></div></div>
+      <div class="skill"><span>JavaScript</span><div class="progress"><div style="width:60%"></div></div></div>
+      <div class="skill"><span>Outils numériques (Excel, Canva, CRM)</span><div class="progress"><div style="width:85%"></div></div></div>
+      <div class="skill"><span>Business & Marketing</span><div class="progress"><div style="width:75%"></div></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="contact" class="contact">
+  <h2>Contact</h2>
+  <form id="contactForm" novalidate>
+    <label for="name">Nom complet</label>
+    <input id="name" type="text" placeholder="Votre nom">
+    <div class="error" id="nameError"></div>
+    <label for="email">Email</label>
+    <input id="email" type="email" placeholder="vous@exemple.com">
+    <div class="error" id="emailError"></div>
+    <label for="message">Message</label>
+    <textarea id="message" rows="5" placeholder="Votre message..."></textarea>
+    <div class="error" id="messageError"></div>
+    <button type="submit">Envoyer</button>
+    <div id="formResult"></div>
+  </form>
+</section>
+
+<footer>
+  © 2025 CHIADJEU Djennie Kartel — Douala, Cameroun
+</footer>
+
+<script src="js/app.js"></script>
+</body>
+</html>
